@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relasyon Era Comparison</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .glow-animation {
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { filter: hue-rotate(0deg) saturate(100%); box-shadow: 0 0 5px rgba(255, 255, 255, 0.3); }
+            to { filter: hue-rotate(360deg) saturate(150%); box-shadow: 0 0 20px rgba(255, 255, 255, 0.7); }
+        }
+        
+        .image-container img {
+            transition: all 2s ease;
+        }
+        
+        .table-row:hover {
+            background-color: rgba(59, 130, 246, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen py-8 px-4">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+            Pagkumpara ng mga Relasyon Era
+        </h1>
+        
+        <!-- Main Table -->
+        <div class="overflow-x-auto mb-16">
+            <table class="w-full border-collapse bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+                <thead>
+                    <tr class="bg-gray-700">
+                        <th class="py-4 px-6 text-left">Era</th>
+                        <th class="py-4 px-6 text-left">Paglalarawan</th>
+                        <th class="py-4 px-6 text-left">Kahinaan</th>
+                        <th class="py-4 px-6 text-left">Bakit Hindi Gusto?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row border-b border-gray-700">
+                        <td class="py-4 px-6 font-semibold">Monogamy Era</td>
+                        <td class="py-4 px-6">Isang tao lamang ang partner</td>
+                        <td class="py-4 px-6">Limitadong pagpipilian</td>
+                        <td class="py-4 px-6">Nabibigatan sa pagmamahal ng tapat</td>
+                    </tr>
+                    <tr class="table-row border-b border-gray-700">
+                        <td class="py-4 px-6 font-semibold">Bigamy Era</td>
+                        <td class="py-4 px-6">Dalawang kasal sa parehong oras</td>
+                        <td class="py-4 px-6">Legal na problema</td>
+                        <td class="py-4 px-6">Maling paniniwala sa pagmamahal</td>
+                    </tr>
+                    <tr class="table-row border-b border-gray-700">
+                        <td class="py-4 px-6 font-semibold">Ex Era</td>
+                        <td class="py-4 px-6">Dating relasyon na nabuwag</td>
+                        <td class="py-4 px-6">Emotional baggage</td>
+                        <td class="py-4 px-6">Nabubuhay pa rin sa nakaraan</td>
+                    </tr>
+                    <tr class="table-row border-b border-gray-700">
+                        <td class="py-4 px-6 font-semibold">Taken Era</td>
+                        <td class="py-4 px-6">May kasalukuyang partner</td>
+                        <td class="py-4 px-6">Restrictive freedom</td>
+                        <td class="py-4 px-6">Hindi makapagpili ng iba</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Open Relationship Section -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Open Relationship: Ang Alternatibo</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold mb-4">10 Utos para sa Open Relationship:</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start"><span class="mr-2">✓</span> Magpakita ng respeto sa bawat isa</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Manatiling transparent sa emosyon</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Huwag magsinungaling tungkol sa ibang partners</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Magkaroon ng malinaw na boundary</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Magbigay ng space sa personal growth</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Huwag manghiya sa mga pangarap</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Magtulungan sa pag-unawa sa sarili</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Huwag maging possessive</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Magkaroon ng regular na komunikasyon</li>
+                        <li class="flex items-start"><span class="mr-2">✓</span> Magbigay ng suporta sa bawat isa</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold mb-4">Kung Bakit Gusto Ko Sa Open Relationship:</h3>
+                    <p class="mb-4">Sa mundo kung saan lahat ay "taken", ang open relationship ay nagbibigay ng kalayaan na makapagpili ng mas maraming posibilidad nang walang pagbabanta sa eksklusibidad.</p>
+                    <p>Ito ay nagpapakita na ang tunay na pagmamahal ay hindi nangangailangan ng pagpigil, kundi ng pag-unawa at pagtutulong-tulong.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Interactive Images Section -->
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Interactive Visuals</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="image-container cursor-pointer bg-gray-800 p-4 rounded-lg shadow-lg hover:bg-gray-700 transition-all duration-300" onclick="animateImage(this)">
+                    <img src="https://picsum.photos/seed/openlove/300/200.jpg" alt="Open Love" class="w-full h-48 object-cover rounded-md mb-4">
+                    <p class="text-center">Open Love Concept</p>
+                </div>
+                
+                <div class="image-container cursor-pointer bg-gray-800 p-4 rounded-lg shadow-lg hover:bg-gray-700 transition-all duration-300" onclick="animateImage(this)">
+                    <img src="https://picsum.photos/seed/freedom/300/200.jpg" alt="Freedom" class="w-full h-48 object-cover rounded-md mb-4">
+                    <p class="text-center">Kalayaan sa Pagpili</p>
+                </div>
+                
+                <div class="image-container cursor-pointer bg-gray-800 p-4 rounded-lg shadow-lg hover:bg-gray-700 transition-all duration-300" onclick="animateImage(this)">
+                    <img src="https://picsum.photos/seed/trust/300/200.jpg" alt="Trust" class="w-full h-48 object-cover rounded-md mb-4">
+                    <p class="text-center">Tinataglay na Pagtitiwala</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="text-center mt-16 py-8 border-t border-gray-700">
+            <p>&copy; 2023 Relasyon Era Comparison. Lahat ng karapatan pinananatili.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Text-to-Speech function
+        function speak(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'tl-PH';
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                speechSynthesis.speak(utterance);
+            } else {
+                console.log("Text-to-speech not supported");
+            }
+        }
+
+        // Image animation function
+        function animateImage(element) {
+            const img = element.querySelector('img');
+            const text = element.querySelector('p').textContent;
+            
+            // Add glow effect
+            img.classList.add('glow-animation');
+            
+            // Change colors
+            setTimeout(() => {
+                img.style.filter = 'hue-rotate(90deg) saturate(120%)';
+            }, 500);
+            
+            setTimeout(() => {
+                img.style.filter = 'hue-rotate(180deg) saturate(140%)';
+            }, 1000);
+            
+            setTimeout(() => {
+                img.style.filter = 'hue-rotate(270deg) saturate(160%)';
+            }, 1500);
+            
+            setTimeout(() => {
+                img.style.filter = 'hue-rotate(360deg) saturate(180%)';
+            }, 2000);
+            
+            // Remove glow after animation
+            setTimeout(() => {
+                img.classList.remove('glow-animation');
+                img.style.filter = '';
+            }, 2500);
+            
+            // Speak the text
+            speak(text);
+        }
+
+        // Initial voiceover when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            speak("Welcome to the Relationship Era Comparison. Click on any image to see the magic happen!");
+        });
+    </script>
+</body>
+</html>
